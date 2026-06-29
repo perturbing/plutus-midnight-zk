@@ -8024,69 +8024,6 @@
     [
       [
         {
-          "op": "Fixed",
-          "query_index": 10
-        }
-      ],
-      [
-        {
-          "op": "Fixed",
-          "query_index": 17
-        },
-        {
-          "op": "Advice",
-          "query_index": 2
-        },
-        {
-          "op": "Product"
-        }
-      ]
-    ],
-    [
-      [
-        {
-          "op": "Fixed",
-          "query_index": 10
-        }
-      ],
-      [
-        {
-          "op": "Fixed",
-          "query_index": 17
-        },
-        {
-          "op": "Advice",
-          "query_index": 3
-        },
-        {
-          "op": "Product"
-        }
-      ]
-    ],
-    [
-      [
-        {
-          "op": "Fixed",
-          "query_index": 10
-        }
-      ],
-      [
-        {
-          "op": "Fixed",
-          "query_index": 17
-        },
-        {
-          "op": "Advice",
-          "query_index": 4
-        },
-        {
-          "op": "Product"
-        }
-      ]
-    ],
-    [
-      [
-        {
           "op": "Advice",
           "query_index": 23
         }
@@ -8148,48 +8085,6 @@
     ]
   ],
   "lookup_table_exprs": [
-    [
-      [
-        {
-          "op": "Fixed",
-          "query_index": 11
-        }
-      ],
-      [
-        {
-          "op": "Fixed",
-          "query_index": 12
-        }
-      ]
-    ],
-    [
-      [
-        {
-          "op": "Fixed",
-          "query_index": 11
-        }
-      ],
-      [
-        {
-          "op": "Fixed",
-          "query_index": 12
-        }
-      ]
-    ],
-    [
-      [
-        {
-          "op": "Fixed",
-          "query_index": 11
-        }
-      ],
-      [
-        {
-          "op": "Fixed",
-          "query_index": 12
-        }
-      ]
-    ],
     [
       [
         {

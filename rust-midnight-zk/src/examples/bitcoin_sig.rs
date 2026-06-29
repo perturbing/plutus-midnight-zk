@@ -72,8 +72,8 @@ impl Relation for BitcoinSigCircuit {
         instance: Value<Self::Instance>,
         witness: Value<Self::Witness>,
     ) -> Result<(), Error> {
-        let secp256k1_curve = std_lib.secp256k1_curve();
-        let secp256k1_scalar = std_lib.secp256k1_scalar();
+        let secp256k1_curve = std_lib.secp256k1();
+        let secp256k1_scalar = secp256k1_curve.scalar_field_chip();
         let secp256k1_base = secp256k1_curve.base_field_chip();
 
         let pk = secp256k1_curve.assign_as_public_input(layouter, instance.map(|(pk, _)| pk))?;
@@ -136,7 +136,7 @@ impl Relation for BitcoinSigCircuit {
         ZkStdLibArch {
             sha2_256: true,
             secp256k1: true,
-            nr_pow2range_cols: 4,
+            nr_pow2range_cols: 1,
             ..ZkStdLibArch::default()
         }
     }
@@ -173,7 +173,7 @@ pub fn run(base_dir: &str) {
         58, 59, 239, 164, 80,
     ];
 
-    const K: u32 = 15;
+    const K: u32 = 17;
     let srs = filecoin_srs(K);
 
     let relation = BitcoinSigCircuit;

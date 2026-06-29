@@ -65,8 +65,8 @@ impl Relation for BitcoinThresholdECDSA {
         instance: Value<Self::Instance>,
         witness: Value<Self::Witness>,
     ) -> Result<(), Error> {
-        let secp256k1_curve = std_lib.secp256k1_curve();
-        let secp256k1_scalar = std_lib.secp256k1_scalar();
+        let secp256k1_curve = std_lib.secp256k1();
+        let secp256k1_scalar = secp256k1_curve.scalar_field_chip();
         let secp256k1_base = secp256k1_curve.base_field_chip();
 
         let msg_hash = secp256k1_scalar.assign_as_public_input(layouter, instance.unzip().0)?;
@@ -166,7 +166,7 @@ impl Relation for BitcoinThresholdECDSA {
     fn used_chips(&self) -> ZkStdLibArch {
         ZkStdLibArch {
             secp256k1: true,
-            nr_pow2range_cols: 4,
+            nr_pow2range_cols: 1,
             ..ZkStdLibArch::default()
         }
     }
@@ -181,7 +181,7 @@ impl Relation for BitcoinThresholdECDSA {
 }
 
 pub fn run(base_dir: &str) {
-    const K: u32 = 16;
+    const K: u32 = 18;
     let srs = filecoin_srs(K);
 
     let relation = BitcoinThresholdECDSA;

@@ -68,8 +68,8 @@ impl Relation for EthereumSigExample {
         instance: Value<Self::Instance>,
         witness: Value<Self::Witness>,
     ) -> Result<(), Error> {
-        let secp256k1_curve = std_lib.secp256k1_curve();
-        let secp256k1_scalar = std_lib.secp256k1_scalar();
+        let secp256k1_curve = std_lib.secp256k1();
+        let secp256k1_scalar = secp256k1_curve.scalar_field_chip();
         let secp256k1_base = secp256k1_curve.base_field_chip();
 
         let pk = secp256k1_curve.assign_as_public_input(layouter, instance.map(|(pk, _)| pk))?;
@@ -123,7 +123,7 @@ impl Relation for EthereumSigExample {
         ZkStdLibArch {
             keccak_256: true,
             secp256k1: true,
-            nr_pow2range_cols: 4,
+            nr_pow2range_cols: 1,
             ..ZkStdLibArch::default()
         }
     }
@@ -157,7 +157,7 @@ pub fn run(base_dir: &str) {
         hex_literal::hex!("1ce5858264bbdf0afe617da1dc8f3fa94a350e40442eb0363c3c95be9cd0d6d8"),
     ];
 
-    const K: u32 = 15;
+    const K: u32 = 17;
     let srs = filecoin_srs(K);
 
     let relation = EthereumSigExample;

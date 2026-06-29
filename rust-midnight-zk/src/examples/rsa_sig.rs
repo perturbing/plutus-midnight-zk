@@ -75,7 +75,7 @@ impl Relation for RSASignatureCircuit {
 
     fn used_chips(&self) -> ZkStdLibArch {
         ZkStdLibArch {
-            nr_pow2range_cols: 4,
+            nr_pow2range_cols: 1,
             ..ZkStdLibArch::default()
         }
     }
@@ -90,7 +90,7 @@ impl Relation for RSASignatureCircuit {
 }
 
 pub fn run(base_dir: &str) {
-    const K: u32 = 12;
+    const K: u32 = 14;
     let srs = filecoin_srs(K);
 
     let relation = RSASignatureCircuit;

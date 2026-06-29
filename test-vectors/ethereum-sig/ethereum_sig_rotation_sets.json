@@ -115,27 +115,6 @@
           "eval_idxs": [
             0
           ],
-          "index": 12,
-          "poly_kind": "LookupTable"
-        },
-        {
-          "eval_idxs": [
-            0
-          ],
-          "index": 13,
-          "poly_kind": "LookupTable"
-        },
-        {
-          "eval_idxs": [
-            0
-          ],
-          "index": 14,
-          "poly_kind": "LookupTable"
-        },
-        {
-          "eval_idxs": [
-            0
-          ],
           "index": 9,
           "poly_kind": "Fixed"
         },
@@ -575,30 +554,6 @@
         },
         {
           "eval_idxs": [
-            0,
-            0
-          ],
-          "index": 12,
-          "poly_kind": "LookupProd"
-        },
-        {
-          "eval_idxs": [
-            0,
-            0
-          ],
-          "index": 13,
-          "poly_kind": "LookupProd"
-        },
-        {
-          "eval_idxs": [
-            0,
-            0
-          ],
-          "index": 14,
-          "poly_kind": "LookupProd"
-        },
-        {
-          "eval_idxs": [
             1,
             19
           ],
@@ -747,30 +702,6 @@
             0
           ],
           "index": 11,
-          "poly_kind": "LookupInput"
-        },
-        {
-          "eval_idxs": [
-            0,
-            0
-          ],
-          "index": 12,
-          "poly_kind": "LookupInput"
-        },
-        {
-          "eval_idxs": [
-            0,
-            0
-          ],
-          "index": 13,
-          "poly_kind": "LookupInput"
-        },
-        {
-          "eval_idxs": [
-            0,
-            0
-          ],
-          "index": 14,
           "poly_kind": "LookupInput"
         }
       ]
